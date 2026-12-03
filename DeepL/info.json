@@ -1,0 +1,23 @@
+{
+	"name": "Translator",
+	"description": "This plugin provides a command that translates using DeepL",
+	"authors": [
+		"Wissididom"
+	],
+	"homepage": "https://github.com/Wissididom",
+	"tags": [
+		"translator",
+		"deepl"
+	],
+	"version": "0.0.0",
+	"license": "MIT",
+	"permissions": [
+		{
+			"type": "FilesystemRead",
+			"paths": ["config"]
+		},
+		{
+			"type": "Network"
+		}
+	]
+}
